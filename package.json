@@ -29,7 +29,7 @@
     "katex": "^0.16.22",
     "lru-cache": "^11.2.1",
     "lucide-vue-next": "^0.544.0",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.1.1",
     "markdown-it-highlightjs": "^4.2.0",
     "markdown-it-katex": "^2.0.3",
     "markdown-it-link-attributes": "^4.0.1",
